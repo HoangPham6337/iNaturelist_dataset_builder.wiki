@@ -23,7 +23,7 @@ Similarly, decide on an **output directory** for intermediate results (JSON file
 **Installing**: 
 Install from PyPI:
 ```
-pip install dataset_builder
+pip install dataset_builder_inat
 ```
 Install from source:
 ```
