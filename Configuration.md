@@ -1,5 +1,3 @@
-# Configuration
-
 The pipeline is driven by a YAML configuration file (by default named `config.yaml`). This config specifies what classes to include, where datasets are located, crawling parameters, split ratios, etc. The configuration has four top-level sections: `global`, `paths`, `web_crawl`, and `train_val_split`.
 
 ```yaml

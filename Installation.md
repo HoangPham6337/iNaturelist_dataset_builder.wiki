@@ -1,5 +1,3 @@
-# Installation and Prerequisites
-
 Before using `dataset_builder`, ensure the following prerequisites are met:
 
 **Python**:

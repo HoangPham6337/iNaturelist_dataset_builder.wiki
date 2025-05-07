@@ -1,5 +1,4 @@
-# Using the Orchestrator Script
-
+# Quick Start
 The easiest way to run the entire pipeline is to use `dataset_orchestrator.py`. This script ties together all the functions in sequence. Once your `config.yaml` is ready and the package is installed, you can run the orchestrator from the command line:
 
 ```bash
